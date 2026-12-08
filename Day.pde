@@ -33,7 +33,7 @@ class Day {
 
   // Bigger footprint = more steps (square root so small days are still visible)
   float footSize(int maxSteps) {
-    return map(sqrt(steps), 0, sqrt(maxSteps), 0.2, 1.0);
+    return map(sqrt(steps), 0, sqrt(maxSteps), 0.2, 1.0);     // shrinks gap
   }
 
   void display(int maxSteps) {
