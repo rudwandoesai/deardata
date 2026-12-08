@@ -38,6 +38,7 @@ class Day {
 
   void display(int maxSteps) {
     float s = footSize(maxSteps);
+    fill(colourFor(steps), 230);
     ellipse(x, y, 44 * s, 30 * s);
   }
 
