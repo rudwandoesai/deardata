@@ -38,28 +38,7 @@ class Day {
 
   void display(int maxSteps) {
     float s = footSize(maxSteps);
-    pushMatrix();
-    translate(x, y);
-    rotate(HALF_PI);          // point the foot to the right (walking direction)
-    if (!isLeftFoot()) {
-      scale(-1, 1);           // mirror for the right foot
-    }
-    scale(s);
-
-    noStroke();
-    fill(colourFor(steps), 230);
-
-    // Sole and heel
-    ellipse(0, -6, 30, 44);
-    ellipse(-1, 18, 22, 26);
-
-    // Toes - the big toe is on the inside of the foot
-    ellipse(-9, -36, 11, 13);
-    ellipse(-1, -40, 8, 9);
-    ellipse(6, -38, 7, 8);
-    ellipse(11, -33, 6, 7);
-    ellipse(14, -27, 5, 6);
-    popMatrix();
+    ellipse(x, y, 44 * s, 30 * s);
   }
 
   boolean isHovered(float mx, float my) {
