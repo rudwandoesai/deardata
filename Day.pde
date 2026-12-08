@@ -39,7 +39,11 @@ class Day {
   void display(int maxSteps) {
     float s = footSize(maxSteps);
     fill(colourFor(steps), 230);
-    ellipse(x, y, 44 * s, 30 * s);
+     ellipse(x, y, 44 * s, 30 * s);
+     ellipse(x - 30 * s, y, 26 * s, 22 * s);
+     ellipse(x + 32 * s, y - 10 * s, 8 * s, 8 * s);
+     ellipse(x + 32 * s, y, 8 * s, 8 * s);
+     ellipse(x + 32 * s, y + 10 * s, 8 * s, 8 * s);
   }
 
   boolean isHovered(float mx, float my) {
