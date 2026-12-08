@@ -16,8 +16,8 @@ class Day {
     // 10 footprints per row, like walking across the page
     int col = (number - 1) % 10;
     int row = (number - 1) / 10;
-    x = 90 + col * 80; 
-    y = 150 + row * 78;
+    x = 90 + col * 80;    // BIDMAS
+    y = 150 + row * 78;  
 
     // Left foot slightly higher, right foot slightly lower, like a real trail
     if (isLeftFoot()) {
