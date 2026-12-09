@@ -15,7 +15,7 @@ void setup() {
 }
 
 void draw() {
-  background(250, 247, 240);
+  background(250, 247, 240);  
   drawTitle();
 
   for (Day d : days) {
