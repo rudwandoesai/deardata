@@ -51,7 +51,7 @@ class Day {
   }
 
   void showLabel() {
-    String label = weekday + " " + date + ": " + nfc(steps) + " steps";
+    String label = weekday + " " + date + ": " + nfc(steps) + " steps";   // glues them together, nfc for comma
     textSize(14);
     float w = textWidth(label) + 20;
     float bx = constrain(mouseX + 12, 10, width - w - 10);
