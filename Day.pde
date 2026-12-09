@@ -54,7 +54,7 @@ class Day {
     String label = weekday + " " + date + ": " + nfc(steps) + " steps";   // glues them together, nfc for comma
     textSize(14);
     float w = textWidth(label) + 20;
-    float bx = constrain(mouseX + 12, 10, width - w - 10);
+    float bx = constrain(mouseX + 12, 10, width - w - 10);   //bx being a constraint
     float by = mouseY - 40;
     fill(30, 230);
     noStroke();
