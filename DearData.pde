@@ -93,7 +93,7 @@ void drawLegend() {
   int[] examples = {1000, 5000, 9000, 13000};
   String[] labels = {"under 3,000", "3,000 - 7,999", "8,000 - 11,999", "12,000+"};
   for (int i = 0; i < examples.length; i++) {
-    float x = 60 + i * 210;
+    float x = 60 + i * 210;     //it draws 4 coloured dots with their step ranges, so people know what each colour means.
     float y = 950;
     noStroke();
     fill(colourFor(examples[i]));
