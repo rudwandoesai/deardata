@@ -6,16 +6,16 @@
 //   left and right feet alternate, like real walking
 // Hover over a footprint to see the date and step count.
 
-ArrayList<Day> days = new ArrayList<Day>();
+ArrayList<Day> days = new ArrayList<Day>();  // creates empty list to store objects
 int maxSteps = 0;
 
-void setup() {
-  size(900, 1000);
+void setup() {     //setup runs once at the start and size prepares the window
+  size(900, 900);
   loadData("data.csv");
 }
 
 void draw() {
-  background(250, 247, 240);  
+  background(250, 247, 240);   //runs visualation at 60fps
   drawTitle();
 
   for (Day d : days) {
@@ -26,17 +26,17 @@ void draw() {
 
   // Show details for the footprint under the mouse
   for (Day d : days) {
-    if (d.isHovered(mouseX, mouseY)) {
+    if (d.isHovered(mouseX, mouseY)) {     // It draws every day's footprint , the colour key and shows a label for whichever footprint the mouse is over.
       d.showLabel();
       break;
     }
   }
 }
 
-// Reads each row of the CSV and turns it into a Day object
+
 void loadData(String filename) {
   Table table = loadTable(filename, "header");
-  for (TableRow row : table.rows()) {
+  for (TableRow row : table.rows()) {     // Reads each row of the CSV and turns it into a Day object
     Day d = new Day(
       row.getInt("day"),
       row.getString("date"),
